@@ -1,0 +1,18 @@
+# Personal case library and local indexes
+/data/
+/records/
+.write.lock
+*.sqlite
+*.sqlite-*
+*.sqlite3
+
+# Local configuration and Python caches
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db
