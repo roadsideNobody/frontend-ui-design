@@ -44,3 +44,37 @@ python scripts/memory.py find 动效 --status all
 - [项目规范](references/project.md) 提供保存设计决定的方法，配有 [DESIGN.md 模板](assets/DESIGN.md)。
 - [学习与存储](references/learning.md) 说明如何使用 [个人案例库脚本](scripts/memory.py)。
 - [资源准入](references/resources.md) 说明外部参考与素材的使用范围。
+
+## 开源项目与致谢
+
+### Skill 的设计参考
+
+感谢以下项目为[视觉判断](references/foundations.md)提供参考。表中的许可证适用于各自的上游项目。
+
+| 项目与作者 | 参考内容 | 上游许可证 |
+| --- | --- | --- |
+| [StyleKit](https://github.com/AnxForever/stylekit) · AnxForever | 参考 [StyleKit Learn](https://www.stylekit.top/zh/learn) 的视觉基础，检查排版、间距、色彩和信息层级。 | [MIT](https://github.com/AnxForever/stylekit/blob/dev/LICENSE) |
+| [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · Anthropic | 参考[官方示例](https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples)中选择视觉方向、突出产品特征的方法。 | [Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) |
+
+个人案例库使用 [Python 标准库](https://docs.python.org/3/license.html)读写本地记录，通过 `sqlite3` 调用 [SQLite](https://www.sqlite.org/copyright.html) 建立检索索引。
+
+### 「山野回声」演示的动效来源
+
+- **[Swarm](https://github.com/califa/swarm-site) · Joel Califa** 是多光标协作动效的原作。演示借鉴了光标分工、拖出选框、沿参考线对齐和复制元素的动作。
+- **[Swarm Rebuild](https://github.com/DhvanilPatel/swarm-cursors/tree/eef4b5e38dcfe30064d5272d8ce5ee738d855f80) · Dhvanil Patel** 将这一思路用于已有网页。演示借鉴了先完成主稿、再复制并分别调整内容的顺序。
+
+两个项目均未提供开源许可证，详见 [Swarm Rebuild 的许可说明](https://github.com/DhvanilPatel/swarm-cursors/blob/eef4b5e38dcfe30064d5272d8ce5ee738d855f80/README.md#license)。演示独立实现，仓库未收录这两个项目的代码或素材。
+
+<details>
+<summary>制作和验证演示时使用的开源工具与字体</summary>
+
+| 用途 | 项目 |
+| --- | --- |
+| 绘制海报、生成纸张纹理 | [Pillow](https://github.com/python-pillow/Pillow/blob/main/LICENSE)、[NumPy](https://github.com/numpy/numpy/blob/main/LICENSE.txt) |
+| 中文标题与文字 | [Noto Sans SC](https://github.com/google/fonts/blob/main/ofl/notosanssc/OFL.txt) |
+| 浏览器交互测试与逐帧截图 | [Node.js](https://github.com/nodejs/node/blob/main/LICENSE)、[Playwright](https://github.com/microsoft/playwright/blob/main/LICENSE) |
+| 导出视频 | [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg/blob/master/LICENSE) 提供 [FFmpeg](https://ffmpeg.org/legal.html) 可执行文件，使用 [x264](https://www.videolan.org/developers/x264.html) 编码视频。 |
+
+这些工具和字体仅用于独立演示，安装 Skill 时无需额外安装它们。
+
+</details>
